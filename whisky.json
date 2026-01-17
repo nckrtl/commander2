@@ -1,0 +1,12 @@
+{
+    "disabled": [],
+    "hooks": {
+        "pre-commit": [
+            "./vendor/bin/pint --dirty",
+            "./vendor/bin/rector",
+            "./vendor/bin/phpstan analyse",
+            "bunx lint-staged"
+        ],
+        "pre-push": ["php artisan test"]
+    }
+}

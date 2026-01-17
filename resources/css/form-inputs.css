@@ -1,0 +1,14 @@
+input,
+button[role="combobox"] {
+    @apply rounded-sm px-3 py-0;
+}
+
+input.bg-background,
+button[role="combobox"].bg-background {
+    background-color: #1f1f1f;
+}
+
+input.border-input,
+button[role="combobox"].border-input {
+    border-color: #2c2b2b;
+}

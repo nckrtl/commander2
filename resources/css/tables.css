@@ -1,0 +1,4 @@
+th,
+.th {
+    @apply text-xs font-medium uppercase tracking-[20%] text-[#FFFFFF]/50 dark:bg-[#222222];
+}

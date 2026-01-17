@@ -1,0 +1,21 @@
+@import "livtoff.css";
+@import "form-inputs.css";
+@import "tables.css";
+
+.json-viewer {
+    @apply relative;
+    counter-reset: step;
+    counter-increment: step 0;
+}
+
+.json-viewer .line::before {
+    @apply absolute left-0 z-[1];
+
+    content: counter(step);
+    counter-increment: step;
+    width: 1rem;
+    margin-right: 2.25rem;
+    display: inline-block;
+    text-align: right;
+    color: rgba(115, 138, 148, 0.5);
+}
